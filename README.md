@@ -1,11 +1,8 @@
-# Lumiere — Fine Art Photography Website
+# Lumiere - Fine Art Photography Website
 
 A minimalist React photography website demonstrating core React concepts.
 
-## React Concepts Covered
-
 | Concept | Location |
-|---|---|
 | React Components | All files in `/src/components` and `/src/pages` |
 | Component API | `App.js` — class component with render() |
 | Component Lifecycle | `App.js`, `About.js` — componentDidMount, componentWillUnmount |
